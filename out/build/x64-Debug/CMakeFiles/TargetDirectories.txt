@@ -1,0 +1,2 @@
+D:/Курс разработчик С++/Базовое программирование С++/DZZZ___/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+D:/Курс разработчик С++/Базовое программирование С++/DZZZ___/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,7 @@
+﻿  Leaver.cpp
+D:\Курс разработчик С++\Базовое программирование С++\DZZZ___\Dunamic\Leaver.cpp(3,21): warning C4273: Leaver::leave: несовместимое связывание dll
+      D:\Курс разработчик С++\Базовое программирование С++\DZZZ___\Dunamic\Leaver.h(14,17):
+      см. предыдущее определение "Leaver::leave"
+  
+     Создается библиотека D:\Курс разработчик С++\Базовое программирование С++\DZZZ___\Stastic\x64\Debug\Dunamic.lib и объект D:\Курс разработчик С++\Базовое программирование С++\DZZZ___\Stastic\x64\Debug\Dunamic.exp
+  Dunamic.vcxproj -> D:\Курс разработчик С++\Базовое программирование С++\DZZZ___\Stastic\x64\Debug\Dunamic.dll
